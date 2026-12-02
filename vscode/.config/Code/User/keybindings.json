@@ -18,5 +18,11 @@
     {
         "key": "ctrl+1",
         "command": "workbench.action.toggleMaximizedPanel"
+    },
+    {
+        "key": "alt+r",
+        "command": "workbench.action.tasks.runTask",
+        "args": "Run C++",
+        "when": "editorTextFocus && !findInputFocussed && (resourceExtname == .cpp || resourceFilename == input.txt || resourceFilename == output.txt)"
     }
 ]
