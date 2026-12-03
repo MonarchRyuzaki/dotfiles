@@ -24,5 +24,17 @@
         "command": "workbench.action.tasks.runTask",
         "args": "Run C++",
         "when": "editorTextFocus && !findInputFocussed && (resourceExtname == .cpp || resourceFilename == input.txt || resourceFilename == output.txt)"
+    },
+    {
+        "key": "alt+d r",
+        "command": "workbench.action.tasks.runTask",
+        "args": "Run C++ (Debug)",
+        "when": "editorTextFocus && !findInputFocussed && (resourceExtname == .cpp || resourceFilename == input.txt || resourceFilename == output.txt)"
+    },
+    {
+        "key": "alt+d alt+r",
+        "command": "workbench.action.tasks.runTask",
+        "args": "Run C++ (Debug)",
+        "when": "editorTextFocus && !findInputFocussed && (resourceExtname == .cpp || resourceFilename == input.txt || resourceFilename == output.txt)"
     }
 ]
